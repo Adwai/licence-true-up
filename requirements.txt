@@ -1,0 +1,13 @@
+# Pinned versions so the project installs the same way on every computer.
+streamlit==1.67.0                  # web dashboard
+mcp==2.3.0                         # official Model Context Protocol SDK (servers + client)
+pydantic==2.13.5                   # data validation for tools and agents
+langgraph==1.2.24                  # agent workflow graph
+langgraph-checkpoint-sqlite==3.1.3 # saves LangGraph checkpoints in SQLite
+aiosqlite==0.22.1                  # async SQLite driver used by the checkpointer
+pandas==3.1.1                      # tables
+plotly==7.2.0                      # charts
+python-dotenv==1.2.4               # reads the .env file
+google-genai==3.6.1                # optional Gemini provider
+anthropic==2.14.0                  # optional Anthropic provider
+pytest==9.1.1                      # tests
